@@ -31,19 +31,21 @@ def read_five_ints():
         in_str = input("Give me the next grade in [0 to 10]: ")
         
         if in_str.isdigit():
-            pass
+            pass;
         else:
-            print("Error in read_five_ints: input string is not for an integer");
+            print("Error in read_five_ints: input string is not for an integer")
+            exit()
         
         # convert to int
         num = int(in_str)
         
         # check if the int is not in the interval [0 to 10] print error
         if num >= 0 and num <= 10:
-            pass
+            pass;
            # print("Pass")
         else:
-            print("Error in read_five_ints: input integer outside of range");
+            print("Error in read_five_ints: input integer outside of range")
+            exit()
         
         # add the int to grades at index idx
         grades[idx] = num
@@ -79,7 +81,8 @@ def pick_averaging_method():
         avg = statistics.mode(grades);
         return avg;
     else:
-        print("Error in pick_averaging_method: incorrect option picked");
+        print("Error in pick_averaging_method: incorrect option picked")
+        exit()
     #return val
     
     #pass
